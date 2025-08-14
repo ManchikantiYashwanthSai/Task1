@@ -1,0 +1,6 @@
+2) What is the output  
+
+int a = 5; 
+System.out.println(a++ + ++a) 
+
+A: Output:12

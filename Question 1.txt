@@ -1,0 +1,12 @@
+1)Difference between == and .equals() in Java? 
+
+What happens when you compare two String objects using == and .equals()? 
+ 
+A: The == is a comparison operator which is used to compare reference of two primitive data types or objects.
+   Where as .equals() method is used to compare content or values of two objects.
+
+   when we compare two strings with == then even the content is same but the out results as false because the == operator checks only            
+   whether pointing to same reference or not. 
+     
+   But when you compare to strings using .equals() method  then it checks the content in the strings if it matches then it gives Boolean   
+   true ,else it will give output as false
